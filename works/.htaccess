@@ -1,0 +1,2 @@
+AddType "text/plain; charset=UTF-8" .md .txt
+AddCharset UTF-8 .md .txt
